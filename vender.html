@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vender</title>
+    <link rel="stylesheet" href=".css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+   
+  <header>
+    <div id="logo">
+      <img src="1b198229-9cc9-4801-94ef-6e06bd6751ed-removebg-preview (1).png" alt="Logo DoPovo" />
+      <p class="sobre-logo">DoPovo</p>
+   </div>
+
+    <div id="pesquisa">
+      <input type="text" placeholder="Buscar produtos..." id="barra" />
+      <span class="material-icons icon-lupa">search</span>
+    </div>
+
+    <nav>
+      <a href="html.html"><span class="material-icons">home</span> Início</a>
+      <a href="vender.html"><span class="material-icons">shopping_bag</span> Vender</a>
+      <a href="notificações.html"><span class="material-icons">notifications</span> Notificações</a>
+      <a href="perfil.html"><span class="material-icons">account_circle</span> Perfil</a>
+    </nav>
+  </header>
+
+    <div class="sell-container">
+        <h2>Anunciar Produto</h2>
+      
+        <form class="sell-form">
+
+          <label>Foto do Produto</label>
+          <input type="file" accept="image/*">
+
+          <label>Título do Produto</label>
+          <input type="text" placeholder="Ex: Boneco Gandalf Senhor dos Anéis" required>
+
+          <label>Preço</label>
+          <input type="number" placeholder="Ex: 199.90" step="0.01" required>
+
+          <label>Descrição</label>
+          <textarea rows="5" placeholder="Descreva seu produto..." required></textarea>
+
+          <label>Localização</label>
+          <input type="text" placeholder="Cidade / Estado" required>
+
+          <button type="submit">Publicar Anúncio</button>
+        </form>
+      </div>
+</body>
+</html>

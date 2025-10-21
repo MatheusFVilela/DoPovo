@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Minha Loja</title>
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href=".css" />
+</head>
+<body>
+    
+  <header>
+    <div id="logo">
+      <img src="1b198229-9cc9-4801-94ef-6e06bd6751ed-removebg-preview (1).png" alt="Logo DoPovo" />
+      <p class="sobre-logo">DoPovo</p>
+   </div>
+
+    <div id="pesquisa">
+      <input type="text" placeholder="Buscar produtos..." id="barra" />
+      <span class="material-icons icon-lupa">search</span>
+    </div>
+
+    <nav>
+      <a href="html.html"><span class="material-icons">home</span> Início</a>
+      <a href="vender.html"><span class="material-icons">shopping_bag</span> Vender</a>
+      <a href="notificações.html"><span class="material-icons">notifications</span> Notificações</a>
+      <a href="perfil.html"><span class="material-icons">account_circle</span> Perfil</a>
+    </nav>
+  </header>
+
+      <div class="container">
+        <!-- radios -->
+        <input type="radio" name="slide" id="img1" checked>
+        <input type="radio" name="slide" id="img2">
+        <input type="radio" name="slide" id="img3">
+        <input type="radio" name="slide" id="img4">
+      
+        <!-- miniaturas -->
+        <div class="miniaturas">
+          <label for="img1"><img src="gandalf.jpg" alt="thumb 1"></label>
+          <label for="img2"><img src="gandalf2.jpg" alt="thumb 2"></label>
+          <label for="img3"><img src="gandalf3.jpg" alt="thumb 3"></label>
+          <label for="img4"><img src="gandalf.jpg" alt="thumb 4"></label>
+        </div>
+      
+        <!-- foto principal -->
+        <div class="foto-principal">
+          <img src="gandalf.jpg" alt="Produto 1">
+          <img src="gandalf2.jpg" alt="Produto 2">
+          <img src="gandalf3.jpg" alt="Produto 3">
+          <img src="gandalf.jpg" alt="Produto 4">
+        </div>
+      
+        <!-- infos -->
+        <div class="info">
+          <div class="titulo">Boneco Gandalf Senhor dos Anéis</div>
+          <div class="avaliacao">⭐ 4.8 | 320 avaliações</div>
+          <div class="preco">R$ 199,90</div>
+          <div class="descricao">
+            Boneco de pelúcia do personagem Gandalf, feito à mão com materiais de alta qualidade. Ideal para colecionadores e fãs da saga Senhor dos Anéis.
+          </div>
+          <div class="botoes">
+            <button class="comprar">Fale com o vendedor</button>
+            <button class="Carrinho">Favoritar ⭐</button>
+          </div>
+          <div class="especificacoes">
+            <h3>Especificações:</h3>
+            <ul>
+              <li>Altura: 30 cm</li>
+              <li>Material: Pelúcia e enchimento de fibra</li>
+              <li>Indicado para maiores de 3 anos</li>
+              <li>Produto artesanal</li>
+            </ul>
+            <div class="local">
+              <h3>Localização do vendedor:</h3>
+              <p>São Paulo, SP</p>
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.1234567890123!2d-46.63330968412345!3d-23.55052018456789!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c123456789%3A0x123456789abcdef0!2sSão%20Paulo%2C%20SP%2C%20Brasil!5e0!3m2!1spt-BR!2sus!4v1610000000000" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>      
+    <script src="nome.js"></script>
+</body>
+</html>

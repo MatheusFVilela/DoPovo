@@ -1,0 +1,799 @@
+/* 1. Importação de fontes */
+@import url('https://fonts.googleapis.com/css2?family=Story+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+/* 2. Reset e estilos globais */
+html {
+    height: 100%;
+}
+
+body {
+    height: 100%;
+    margin: 0;
+    background: linear-gradient(#1c9c89,#d2e3c3);
+}
+
+.FonteDaora {
+    font-family: 'Montserrat', sans-serif;
+}
+
+#BGDiamante {
+    background-color: blue;
+    height: 100%;
+    width: 80%;
+}
+
+#diamantegif {
+    height: 70%;
+    width: 70%;
+}
+
+#SearchDiv {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#PerfilSpan {
+    font-family: 'Montserrat', sans-serif;
+    color: black;
+    transition: 0.1s ease;
+}
+
+#PerfilSpan:hover {
+    color: #1c9c89;
+    transition: 0.1s ease;
+}
+
+#PerfilSpan:active {
+    transform: scale(0.9);
+    transition: 0.1s ease;
+}
+
+#BarraNav {
+    display: flex;
+    align-items: center;
+    height: 15%;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.301);
+    background-color: #d2e3c3;
+}
+
+
+#NavDiv {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+
+}
+
+#PaiLogo {
+    height: 100%;
+    width: 130px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#LogoDiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+
+
+
+}
+
+#SpanDiv {
+    height: 100%;
+    width: 9%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+/* DoPovo */
+
+#DoPovoTexto {
+ font-family: "Bricolage Grotesque";
+ font-size: 1.6rem;
+ font-weight: bold;
+ margin-right: 170px;
+}
+
+/* 4. Sessão Home */
+#OutraDivPerfil {
+    height: 100%;
+    width: 12%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#DivTextoPerfil {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 30%;
+    width: 100%;
+ 
+
+}
+
+#DivIconePerfil {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+
+
+}
+
+#IconePerfil {
+
+    height: 58px;
+    width: 58px;
+    transition: 0.2s ease;
+}
+
+#TrueHomeImg {
+
+    height: 51px;
+    width: 51px;
+    transition: 0.2s ease;
+}
+
+#TextoPerfil {
+    margin-right: 10px;
+    font-family: 'Montserrat', sans-serif;
+    transition: 0.2s ease;
+    font-size: 18px;
+}
+
+#PaiTextoPerfil {
+    margin-bottom: 7px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 24%;
+    width: 100%;
+}
+
+#PaiTrueTexto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 25%;
+    width: 100%;
+}
+
+#PaiTextoVendas {
+    margin-bottom: 7px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 48px;
+    height: 24%;
+    width: 100%;
+}
+
+#TrueTexto {
+    font-family: 'Montserrat', sans-serif;
+    transition: 0.2s ease;
+    font-size: 18px;
+}
+
+#TrueHomeImg:hover, 
+#TrueTexto:hover {
+    cursor: pointer;
+    transform: scale(1.2);
+    transition: 0.3s ease;
+}
+
+#TrueHomeImg:active, 
+#TrueTexto:active {
+    transform: scale(0.9);
+    transition: 0.1s ease;
+}
+
+#IconePerfil:hover,
+#TextoPerfil:hover {
+    cursor: pointer;
+    transform: scale(1.2);
+    transition: 0.3s ease;
+}
+
+#TextoPerfil:active {
+    transform: scale(0.9);
+    transition: 0.1s ease;
+}
+
+#IconePerfil:active {
+    transform: scale(0.9);
+    transition: 0.1s ease;
+}
+
+#DivTrueHome {
+    height: 100%;
+    width: 12%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* 5. Sessão Vendas */
+#DivVendas {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    height: 100%;
+    width: 12%;
+
+}
+
+#TextoVendas {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    transition: 0.2s ease;
+}
+
+#PaiIconeVendas {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-right: 150px;
+}
+
+#DivVendasTexto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    background-color: red;
+}
+
+#IconeVendas {
+    height: 58px;
+    width: 58px;
+    margin-right: 49px;
+}
+
+#IconeVendas:hover,
+#TextoVendas:hover {
+    cursor: pointer;
+    transform: scale(1.2);
+    transition: 0.3s ease;
+}
+
+#IconeVendas:active {
+    transform: scale(0.9);
+    transition: 0.1s ease;
+}
+
+#TextoHome:active {
+    transform: scale(0.9);
+    transition: 0.1s ease;
+}
+
+#TextoVendas:active {
+    transform: scale(0.9);
+    transition: 0.1s ease;
+}
+
+/* 6. Logo DoPovo */
+#DoPovoLogo {
+    height: 145px;
+    width: 145px;
+    font-weight: bolder;
+    font-family: "Work Sans", sans-serif;
+}
+
+#DoPovoLogo:hover {
+    cursor: pointer;
+    transform: scale(1.2);
+    transition: 0.3s ease;
+}
+
+#DoPovoLogo:active {
+    transform: scale(0.9);
+    transition: 0.1s ease;
+}
+
+/* 7. Container principal */
+#container {
+    height: 72%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* 8. Formulário */
+#form1 {
+    height: 85%;
+    border: solid 1px black;
+    width: 80%;
+    border-radius: 9px;
+    box-shadow: 5px 5px 15px rgb(143, 143, 143);
+}
+
+/* 9. Estrutura geral */
+#PaiDeTodos {
+    width: 1400px;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    border-radius: 9px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.288);
+    background: linear-gradient(#d2e3c3,#d2e3c3);
+}
+
+/* 10. Perfil do usuário */
+#PerfilJosé {
+    height: 200px;
+    margin-left: 8px;
+    object-fit: cover;
+    border-radius: 50%;
+    max-width: 200px;
+    max-height: 200px;
+}
+
+#DivPerfil {
+    height: 100%;
+    width: 45%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#PaiPerfil {
+    height: 200px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 200px;
+}
+
+#EditUser {
+    margin-left: 12px;
+}
+
+#Info {
+    margin-left: 12px;
+}
+
+/* 11. Inputs e botões */
+.FirstName {
+    margin-left: 32px;
+    width: 90%;
+    max-width: 300px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    padding: 11px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(197, 219, 238);
+    transition: 0.1s ease;
+
+}
+
+.FirstName:hover {
+
+    transition: 0.3s ease;
+    transform: scale(1.01);
+    box-shadow: 5px 5px 15px #61817c38;
+
+}
+
+.FirstName:active { 
+    -webkit-transform-origin-y: 35cqh;
+    transition: 0.5s ease;
+}
+
+#BotãoMudarFoto {
+    height: 50px;
+    width: 150px;
+    border-radius: 5px;
+    border: none;
+    transition: 0.2s ease;
+    background-color: rgb(197, 219, 238);
+    background-color: #1c9c89;
+    color: #ffffff;
+    font-family: "Bricolage Grotesque";
+    font-size: 15px;
+    margin-left: 2.8px;
+    
+}
+
+#BotãoMudarFoto:hover {
+    background-color: #ffffff;
+    transition: 0.3s ease;
+    color: #1c9c89;
+    cursor: pointer;
+    
+}
+
+#BotãoMudarFoto:active {
+    transform: scale(0.9);
+    transition: 0.1s ease;
+    background-color: #1c9c89;
+    color: white;
+}
+
+#InputNome,
+#InputEmail {
+    background-color: rgb(255, 255, 255);
+    transition: 0.2s ease;
+
+}
+
+/* 12. Layout de inputs */
+#DivInputs {
+    height: 50%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    margin-left: 20px;
+
+}
+
+#PaiDireita {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 600px;
+    width: 820px;
+
+}
+
+#FormAbaComentário {
+    background-color: white;
+    height: 120px;
+    width: 420px;
+    border-radius: 9px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.199);
+    border: none;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+}
+
+#PaiÁrea {
+    height: 110px;
+    width: 400px;
+}
+
+#ÁreaComentário {
+    margin-top: 8px;
+    width: 395px;
+    height: 95px;
+
+}
+
+#divEnviar {
+
+    height: 100px;
+    width: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+#ComentáriosTexto{
+    margin-left: 48px;
+}
+
+#BotãoEnviarComentário {
+
+    height: 50px;
+    width: 200px;
+    border-radius: 5px;
+    border: none;
+    background-color: #1c9c89;
+    transition: 0.8s ease;
+    margin-bottom: 3px;
+    color: white;
+    font-family: "Bricolage Grotesque";
+    font-size: 15px;
+    letter-spacing: 0.7px;
+}
+
+#BotãoEnviarComentário:hover {
+    background-color: #ffffff;
+    transition: 0.3s ease;
+    color: #1c9c89;
+    cursor: pointer;
+}
+
+#BotãoEnviarComentário:active {
+    transform: scale(0.9);
+    transition: 0.1s ease;
+    background-color: #1c9c89;
+    color: white;
+
+}
+
+#PaiEnviar {
+    height: 220px;
+    width: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-left: 50px;
+}
+
+
+#BisavôComentário {
+    height: 100px;
+    width: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+#AvôComentário {
+    height: 70px;
+    width: 1000px;
+    display: flex;
+    justify-content: center;
+ 
+}
+#DivPrincipais {
+    width: 30%;
+    min-width: 280px;
+    height: 80%;
+    box-sizing: border-box;
+}
+
+#PrincipaisMeio {
+    height: 22%;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* 13. Layout de edição e info */
+#EditUserDiv {
+    display: flex;
+    height: 78%;
+    justify-content: center;
+}
+
+#InfoDiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 17%;
+    margin-bottom: 9px;
+    box-sizing: border-box;
+}
+
+/* 14. Imagem e alteração de foto */
+#MudarFotoImg {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 50%;
+    width: 100%;
+}
+
+#PaiMudarFoto {
+    height: 90%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+/* 15. Transições */
+.TransiçãoElementos {
+    transition: 0.3s ease;
+    font-family: "Story Script";
+}
+
+.OutrasTransições {
+    transition: 0.3s ease;
+}
+
+/* 16. Mais Textos */
+
+#PrimeiroNomeTexto,
+#EmailTexto {
+    margin-left: 22px;
+    font-family: "Bricolage Grotesque";
+}
+
+#EditUserTexto {
+
+    transition: 0.3s;
+    margin-left: 9px;
+
+}
+
+#InfoTexto {
+
+    margin-left: 51px;
+
+}
+
+
+/* ... todo seu CSS anterior ... */
+
+/* Adicione ao final do arquivo: */
+
+/* Bolinhas intuitivas do perfil */
+#bolinhas-perfil {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+
+}
+
+.bolinha-perfil {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 2px solid #ffffff;
+    display: inline-block;
+    transition: background 0.2s;
+}
+
+.bolinha-perfil.active {
+    background: #1c9c89;
+    border: 2px solid #ffffff0c;
+}
+
+header {
+    background: #7FA653;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1% 2%;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 0 2px 5px rgba(0, 0, 0, 0.1);
+    height: 10vh;
+  }
+
+  #logo {
+  position: relative;
+  display: inline-block;
+}
+
+.sobre-logo {
+    position: absolute;
+    bottom: 30px; 
+    left: 60px;   
+    color: white;
+    font-size: 1.4rem;
+    font-weight: bold;
+    pointer-events: none;
+}
+
+
+  #logo img {
+    height: 97px;
+    object-fit: contain;
+  }
+
+  #logo p {
+    font-size: 1.7rem;
+    margin-left: 10px;
+    color: white;
+  }
+
+  #barra {
+    width: 43vw;
+    height: 45px;
+    padding: 0 50px 0 15px;
+    border: none;
+    border-radius: 20px;
+    font-size: 1rem;
+    transition: 0.2s ease;
+  }
+
+  #barra:hover {
+    transition: 0.3s ease;
+    transform: scale(1.01);
+    box-shadow: 5px 5px 15px #61817c28;
+  }
+
+  #barra:active {
+    -webkit-transform-origin-y: 35cqh;
+    transition: 0.2s ease;
+  }
+
+  .icon-lupa {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 24px;
+    color: #7FA653;
+    pointer-events: none;
+  }
+
+  /* NAV */
+  nav {
+    display: flex;
+    gap: 2rem;
+  }
+
+  nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: color 0.3s;
+  }
+
+  nav a:hover {
+    color: #156845;
+  }
+
+  #pesquisa {
+    position: relative;
+    margin: 0 1rem;
+  }
+.btnlogin {
+    display: flex;
+    align-items: center;
+    background-color: #1c9c89;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s;
+    font-family: 'Bricolage Grotesque', sans-serif;
+}
+.btnlogin:hover {
+    background-color: #156845;
+}
+.btnlogin:active {
+    transform: scale(0.95);
+}
