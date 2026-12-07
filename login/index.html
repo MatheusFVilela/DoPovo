@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastrar — DoPovo</title>
+  <link rel="stylesheet" href="unificado.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <header class="topo">
+    <a href="homepage/html.html" class="logo">
+      <img src="images/logo BOLOTA.png"
+           onerror="this.onerror=null; this.src='../images/logo BOLOTA.png';"
+           id="img" alt="Logo DoPovo" />
+      <span id="sobre">DOPOVO</span>
+    </a>
+
+    <div class="slogan">SEU MELHOR CAMINHO É AQUI</div>
+
+    <nav class="menu">
+      <a href="entrar.html">ENTRAR</a>
+      <button type="button" class="btn-entrar" onclick="window.location.href='entrar.html'">JÁ TENHO CONTA</button>
+    </nav>
+  </header>
+
+  <main class="auth-wrapper">
+    <div class="Login-caixa">
+      <div class="auth-header-box">
+        <h2>Cadastrar</h2>
+        <p id="p">Bem-vindo! <span>Crie sua conta</span></p>
+      </div>
+
+      <form onsubmit="event.preventDefault(); window.location.href='homepage/html.html';">
+        <div class="input-grupo">
+          <i class="bi bi-envelope-fill input-icone-esq"></i>
+          <input id="email" type="email" placeholder="Exemplo@gmail.com" required />
+        </div>
+
+        <div class="senha-container">
+          <i class="bi bi-lock-fill input-icone-esq"></i>
+          <input id="senha" type="password" placeholder="Senha (8+ caracteres)" required minlength="8" />
+          <i class="bi bi-eye-fill" id="btn-senha" onclick="mostraSenha()" title="Mostrar/Ocultar senha"></i>
+        </div>
+
+        <button id="principal" type="submit">Criar Conta</button>
+      </form>
+
+      <div class="divisor">ou cadastre-se com</div>
+
+      <div id="icones">
+        <button type="button" class="social-btn" aria-label="Cadastrar com Facebook">
+          <i class="fa-brands fa-facebook"></i>
+        </button>
+        <button type="button" class="social-btn" aria-label="Cadastrar com Google">
+          <i class="fa-brands fa-google"></i>
+        </button>
+        <button type="button" class="social-btn" aria-label="Cadastrar com Apple">
+          <i class="fa-brands fa-apple"></i>
+        </button>
+        <button type="button" class="social-btn" aria-label="Cadastrar com LinkedIn">
+          <i class="fa-brands fa-linkedin"></i>
+        </button>
+      </div>
+
+      <div id="btn">
+        <button type="button" id="btn2">
+          <i class="bi bi-telephone-fill"></i> Efetuar cadastro com o número
+        </button>
+      </div>
+
+      <p class="trocar-tela-texto">
+        Já possui uma conta? <a href="entrar.html">Entrar</a>
+      </p>
+    </div>
+  </main>
+
+  <script>
+    function mostraSenha() {
+      const inputSenha = document.getElementById("senha");
+      const btnIcone = document.getElementById("btn-senha");
+      if (inputSenha.type === "password") {
+        inputSenha.type = "text";
+        btnIcone.classList.replace("bi-eye-fill", "bi-eye-slash-fill");
+      } else {
+        inputSenha.type = "password";
+        btnIcone.classList.replace("bi-eye-slash-fill", "bi-eye-fill");
+      }
+    }
+  </script>
+</body>
+</html>

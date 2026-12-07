@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notificações — DoPovo</title>
+  <link rel="stylesheet" href=".css" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <a href="html.html" id="logo">
+      <img src="../images/1b198229-9cc9-4801-94ef-6e06bd6751ed-removebg-preview (1).png" alt="Logo DoPovo" />
+      <p class="sobre-logo">DoPovo</p>
+    </a>
+
+    <div id="pesquisa">
+      <span class="material-icons icon-lupa">search</span>
+      <input type="text" placeholder="Buscar produtos artesanais, brinquedos, decoração..." id="barra" autocomplete="off" />
+      <button type="button" id="limpar-busca" title="Limpar busca">✕</button>
+      <div id="dropdown-busca" class="dropdown-busca"></div>
+    </div>
+
+    <nav>
+      <a href="html.html"><span class="material-icons">home</span> Início</a>
+      <a href="vender.html"><span class="material-icons">shopping_bag</span> Vender</a>
+      <a href="notificações.html" class="nav-ativo"><span class="material-icons">notifications</span> Notificações</a>
+      <a href="perfil.html"><span class="material-icons">account_circle</span> Perfil</a>
+    </nav>
+  </header>
+
+  <main class="notif-page">
+    <section id="notificacoes">
+      <div class="notif-topo">
+        <div>
+          <h1>Notificações <span class="badge-nao-lidas" id="contador-nao-lidas">2 novas</span></h1>
+          <p class="notif-subtitulo">Acompanhe as mensagens e o interesse dos compradores nos seus anúncios.</p>
+        </div>
+        <button type="button" class="btn-marcar-todas" id="btn-marcar-todas">
+          <span class="material-icons">done_all</span> Marcar todas como lidas
+        </button>
+      </div>
+
+      <!-- FILTROS -->
+      <div class="notif-filtros">
+        <button type="button" class="filtro-btn ativo" data-filtro="todas">Todas</button>
+        <button type="button" class="filtro-btn" data-filtro="nao-lidas">Não lidas</button>
+        <button type="button" class="filtro-btn" data-filtro="lidas">Lidas</button>
+      </div>
+
+      <!-- LISTA DE NOTIFICAÇÕES -->
+      <div class="notif-lista" id="lista-notificacoes">
+        <div class="notificacao nao-lida"
+             data-id="1"
+             data-remetente="João Silva"
+             data-produto="Pimenta em conserva"
+             data-horario="Hoje, às 14:32"
+             data-mensagem="Olá! Tudo bem? Ainda tem potes dessa pimenta em conserva disponíveis? Gostaria de encomendar 2 unidades se der para retirar no centro.">
+          <div class="notif-esquerda">
+            <div class="notif-avatar">JS</div>
+            <div class="notif-conteudo">
+              <p><strong>João Silva</strong> enviou uma mensagem sobre seu produto <em>"Pimenta em conserva"</em>.</p>
+              <span class="notif-tempo">
+                <span class="material-icons">schedule</span> Hoje, às 14:32
+              </span>
+            </div>
+          </div>
+          <div class="notif-acoes">
+            <button type="button" class="ver-mensagem">
+              <span class="material-icons">chat</span> Ver mensagem
+            </button>
+          </div>
+        </div>
+
+        <div class="notificacao nao-lida"
+             data-id="2"
+             data-remetente="Maria Oliveira"
+             data-produto="Pimenta em conserva"
+             data-horario="Ontem, às 19:15"
+             data-mensagem="Boa noite! Essa pimenta em conserva é muito ardida ou mais suave? Faz entrega na região?">
+          <div class="notif-esquerda">
+            <div class="notif-avatar avatar-alt">MO</div>
+            <div class="notif-conteudo">
+              <p><strong>Maria Oliveira</strong> enviou uma mensagem sobre seu produto <em>"Pimenta em conserva"</em>.</p>
+              <span class="notif-tempo">
+                <span class="material-icons">schedule</span> Ontem, às 19:15
+              </span>
+            </div>
+          </div>
+          <div class="notif-acoes">
+            <button type="button" class="ver-mensagem">
+              <span class="material-icons">chat</span> Ver mensagem
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="notif-vazia" id="notif-vazia" style="display: none;">
+        <span class="material-icons">notifications_none</span>
+        <p>Nenhuma notificação nesta categoria.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL PARA LER E RESPONDER MENSAGEM -->
+  <div class="modal-overlay" id="modal-mensagem">
+    <div class="modal-caixa">
+      <div class="modal-cabecalho">
+        <div>
+          <span class="modal-tag-produto" id="modal-produto">Produto</span>
+          <h3 id="modal-remetente">Mensagem de Comprador</h3>
+          <small id="modal-horario">Horário</small>
+        </div>
+        <button type="button" class="modal-fechar" id="fechar-modal" title="Fechar">✕</button>
+      </div>
+
+      <div class="modal-corpo" id="modal-historico">
+        <div class="bolha-recebida" id="modal-texto-mensagem"></div>
+      </div>
+
+      <form class="modal-rodape" id="form-resposta">
+        <input type="text" id="input-resposta" placeholder="Escreva uma resposta para o comprador..." required />
+        <button type="submit" class="btn-enviar-resposta">
+          <span class="material-icons">send</span> Enviar
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 DoPovo — Marketplace Comunitário</p>
+  </footer>
+
+  <script src="nome.js"></script>
+</body>
+</html>

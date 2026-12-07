@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anunciar Produto — DoPovo</title>
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href=".css" />
+</head>
+<body>
+
+  <header>
+    <a href="html.html" id="logo">
+      <img src="../images/1b198229-9cc9-4801-94ef-6e06bd6751ed-removebg-preview (1).png" alt="Logo DoPovo" />
+      <p class="sobre-logo">DoPovo</p>
+    </a>
+
+    <div id="pesquisa">
+      <span class="material-icons icon-lupa">search</span>
+      <input type="text" placeholder="Buscar produtos artesanais, brinquedos, decoração..." id="barra" autocomplete="off" />
+      <button type="button" id="limpar-busca" title="Limpar busca">✕</button>
+      <div id="dropdown-busca" class="dropdown-busca"></div>
+    </div>
+
+    <nav>
+      <a href="html.html"><span class="material-icons">home</span> Início</a>
+      <a href="vender.html" class="nav-ativo"><span class="material-icons">shopping_bag</span> Vender</a>
+      <a href="notificações.html"><span class="material-icons">notifications</span> Notificações</a>
+      <a href="perfil.html"><span class="material-icons">account_circle</span> Perfil</a>
+    </nav>
+  </header>
+
+  <main class="sell-page">
+    <div class="sell-header">
+      <h1>Anunciar novo produto</h1>
+      <p>Preencha os dados abaixo para publicar seu item na vitrine da comunidade.</p>
+    </div>
+
+    <div class="sell-layout">
+      <!-- COLUNA ESQUERDA: FORMULÁRIO DO VENDEDOR -->
+      <div class="sell-container">
+        <form class="sell-form" id="form-vender">
+
+          <!-- UPLOAD DE FOTOS -->
+          <div class="form-group">
+            <label for="input-fotos">Fotos do Produto <span class="label-hint">(até 4 fotos)</span></label>
+            <label for="input-fotos" class="upload-area" id="upload-area">
+              <span class="material-icons upload-icon">add_photo_alternate</span>
+              <span class="upload-texto">Clique para escolher ou arraste as fotos aqui</span>
+              <span class="upload-subtexto">PNG, JPG ou WEBP</span>
+              <input type="file" id="input-fotos" accept="image/*" multiple />
+            </label>
+            <div class="preview-fotos-grid" id="preview-fotos-grid"></div>
+          </div>
+
+          <!-- TÍTULO DO PRODUTO -->
+          <div class="form-group">
+            <div class="label-row">
+              <label for="titulo-produto">Título do Produto</label>
+              <span class="char-counter" id="contador-titulo">0/60</span>
+            </div>
+            <input type="text" id="titulo-produto" maxlength="60" placeholder="Ex: Boneco Gandalf Senhor dos Anéis" required />
+          </div>
+
+          <!-- PREÇO E LOCALIZAÇÃO LADO A LADO -->
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="preco-produto">Preço</label>
+              <div class="input-com-icone">
+                <span class="prefixo-moeda">R$</span>
+                <input type="number" id="preco-produto" placeholder="0,00" step="0.01" min="0" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="local-produto">Localização</label>
+              <div class="input-com-icone">
+                <span class="material-icons icone-campo">location_on</span>
+                <input type="text" id="local-produto" placeholder="Ex: São Paulo, SP" required />
+              </div>
+            </div>
+          </div>
+
+          <!-- DESCRIÇÃO -->
+          <div class="form-group">
+            <label for="descricao-produto">Descrição</label>
+            <textarea id="descricao-produto" rows="5" placeholder="Conte detalhes sobre o material, tamanho, estado de conservação ou como foi feito..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn-publicar">
+            <span class="material-icons">publish</span> Publicar Anúncio
+          </button>
+        </form>
+      </div>
+
+      <!-- COLUNA DIREITA: PRÉ-VISUALIZAÇÃO EM TEMPO REAL -->
+      <aside class="sell-preview-aside">
+        <div class="preview-sticky">
+          <span class="preview-badge">
+            <span class="material-icons">visibility</span> Pré-visualização do anúncio
+          </span>
+
+          <div class="card preview-card">
+            <div class="preview-img-box" id="preview-capa-box">
+              <span class="material-icons">image</span>
+              <p>A foto principal aparecerá aqui</p>
+            </div>
+            <div class="card-body">
+              <h4 id="preview-titulo">Título do seu produto</h4>
+              <p id="preview-descricao">A descrição do seu produto aparecerá aqui para os compradores.</p>
+              <div class="preview-rodape">
+                <span id="preview-preco">R$ 0,00</span>
+                <small id="preview-local">
+                  <span class="material-icons">location_on</span> Cidade, Estado
+                </small>
+              </div>
+            </div>
+          </div>
+
+          <div class="dicas-vendedor">
+            <h4><span class="material-icons">tips_and_updates</span> Dicas para vender mais rápido</h4>
+            <ul>
+              <li>Use fotos bem iluminadas mostrando o produto de vários ângulos.</li>
+              <li>Coloque medidas e materiais na descrição.</li>
+              <li>Informe sua cidade e bairro para facilitar a entrega local.</li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 DoPovo — Marketplace Comunitário</p>
+  </footer>
+
+  <script src="nome.js"></script>
+</body>
+</html>
